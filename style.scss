@@ -1,0 +1,177 @@
+---
+---
+
+$header-bg-color: #1f3d34;
+$header-bg-color-secondary: #2f5d50;
+$section-headings-color: #1f3d34;
+$body-link-color: #2f5d50;
+
+@import "{{ site.theme }}";
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #faf8f4;
+  color: #1b1b1b;
+}
+
+/* ---------- Header ---------- */
+.page-header {
+  background-image: none;
+  background-color: #1f3d34;
+  text-align: left;
+  padding: 4.5rem 8vw 3.5rem;
+}
+.project-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.6rem, 7vw, 4.4rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.6rem;
+}
+.project-tagline {
+  max-width: 34ch;
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  font-weight: 400;
+  opacity: 0.92;
+  margin: 0;
+}
+
+/* ---------- Page width ---------- */
+.main-content {
+  max-width: 1100px;
+  padding: 3rem 8vw 4rem;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+.main-content h2,
+.main-content h3,
+.main-content h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1b1b1b;
+  font-weight: 400;
+}
+
+/* ---------- Intro ---------- */
+.intro {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid #d8d3c8;
+}
+.headshot {
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: 0 0 0 1px #d8d3c8;
+  flex-shrink: 0;
+  margin: 0;
+}
+.intro-text { flex: 1; min-width: 260px; }
+.intro-text p { max-width: 62ch; margin: 0 0 1rem; }
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.78rem;
+  color: #6b6b6b;
+}
+.lead {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+.contact { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
+.contact a {
+  display: inline-block;
+  padding: 0.4rem 0.95rem;
+  border: 1px solid #2f5d50;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #2f5d50;
+  transition: background 0.15s, color 0.15s;
+}
+.contact a:hover { background: #2f5d50; color: #fff; }
+
+/* ---------- How I work strip ---------- */
+.strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid #d8d3c8;
+}
+.strip h4 { margin: 0 0 0.4rem; font-size: 1.2rem; }
+.strip p { margin: 0; color: #444; font-size: 0.98rem; }
+.strip .num { font-size: 0.8rem; letter-spacing: 0.1em; color: #6b6b6b; margin-bottom: 0.4rem; }
+
+/* ---------- Projects ---------- */
+#work { margin: 3rem 0 0.4rem; font-size: 2rem; }
+.note { color: #6b6b6b; margin: 0 0 2rem; font-size: 0.95rem; }
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 2.5rem;
+}
+.project-card {
+  background: #fff;
+  border: 1px solid #d8d3c8;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+.project-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08); }
+.project-card .thumb { display: block; background: #f3f0ea; }
+.project-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.card-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; flex: 1; }
+.meta { font-size: 0.78rem; letter-spacing: 0.04em; color: #6b6b6b; margin: 0 0 0.5rem; }
+.card-body h3 { margin: 0 0 0.6rem; font-size: 1.5rem; line-height: 1.2; }
+.card-body p { margin: 0 0 1.1rem; font-size: 0.98rem; }
+.btn-row { margin-top: auto !important; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pill {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  background: #2f5d50;
+  color: #fff !important;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #2f5d50;
+}
+.pill:hover { background: #1f3d34; }
+.pill.ghost { background: transparent; color: #2f5d50 !important; }
+.pill.ghost:hover { background: #2f5d50; color: #fff !important; }
+
+.site-note {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d8d3c8;
+  color: #6b6b6b;
+  font-size: 0.9rem;
+}
+
+/* To use an image as the header banner, upload images/banner.jpg,
+   then remove the comment marks around this block.
+.page-header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+}
+*/
